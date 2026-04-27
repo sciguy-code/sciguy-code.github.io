@@ -1,1 +1,1 @@
-# sciguy-code.github.io
+CS undergrad | C++, Python Developer
